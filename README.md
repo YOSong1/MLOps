@@ -16,5 +16,6 @@ https://drive.google.com/drive/folders/1JQ2kmLnMKMnA_IYjsrtpwts6oRQK5HaM?usp=sha
 >>    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 >>
 >> uv sync
+>> 
 >> python 사용할 파일명
 
