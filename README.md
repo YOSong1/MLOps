@@ -1,10 +1,8 @@
-# Edge_LLM  자료
+# MLOps  자료
 
-https://drive.google.com/drive/folders/1JQ2kmLnMKMnA_IYjsrtpwts6oRQK5HaM?usp=sharing
 
-------------------------
-
-## brave brower
+## brave brower 
+- 광고 없이 온라인 책을 이용할 수 있는 브라우저 추천합니다.
 - https://brave.com/ko/download/
 
 
