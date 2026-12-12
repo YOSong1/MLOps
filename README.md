@@ -13,7 +13,7 @@
 
 ## uv 설치 
 
-- cmd 창에서 다음 명령어 실행
+- 윈도우 시작 -> 검색 -> cmd 선택한 후 실행된 창에서 다음 명령어 실행
 - powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 - 설치 후 다른 cmd 창을 띄우고 확인
