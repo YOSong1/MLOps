@@ -19,6 +19,9 @@
 - 설치 후 다른 cmd 창을 띄우고 확인
 - uv sync
 
+## VS Code 다운로드
+- https://code.visualstudio.com/download 
+
 
 ## 참고할 수 있는 온라인 교재
 - 제목: 인공지능에서 생성형 AI까지
