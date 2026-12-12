@@ -1,6 +1,10 @@
 # MLOps  자료
 
 
+## 공유 자료
+- https://drive.google.com/file/d/1ANgd-adMNVSgudYJAqkG7LYHVwXmJDZq/view?usp=drive_link
+  
+
 ## brave brower 
 - 광고 없이 온라인 책을 이용할 수 있는 브라우저 추천합니다.
 - https://brave.com/ko/download/
@@ -16,4 +20,11 @@
 - uv sync
 
 
+## 참고할 수 있는 온라인 교재
+- 제목: 인공지능에서 생성형 AI까지
+- 링크: https://wikidocs.net/book/19490
 
+- 제목: DevOps·MLOps·AIOps 실전 가이드
+- 링크: https://wikidocs.net/book/19568
+
+   
