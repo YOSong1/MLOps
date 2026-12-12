@@ -22,6 +22,11 @@
 - python --version
 
 
+## Git 설치
+- 윈도우 시작 -> 검색 -> Windows PowerShell 선택한 후 다음 명령어 실행
+- winget install --id Git.Git -e --accept-source-agreements --accept-package-agreements
+
+
 ## VS Code 다운로드
 - https://code.visualstudio.com/download 
 
