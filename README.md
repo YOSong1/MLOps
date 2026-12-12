@@ -3,6 +3,8 @@
 
 ## 공유 자료
 - https://drive.google.com/file/d/1ANgd-adMNVSgudYJAqkG7LYHVwXmJDZq/view?usp=drive_link
+
+- https://drive.google.com/drive/folders/1O3BP3rYeFv1J3tVeb0NxM8hi9fTNnYoh?usp=drive_link
   
 
 ## brave brower 
