@@ -11,13 +11,16 @@
 
 
 
-## uv 설치 
+## uv 설치 및 python 설치
 
 - 윈도우 시작 -> 검색 -> cmd 선택한 후 실행된 창에서 다음 명령어 실행
 - powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 
-- 설치 후 다른 cmd 창을 띄우고 확인
-- uv sync
+- uv 설치 후 새로운 cmd를 실행 한 후 다음 명령어를 순차적으로 실행
+- uv python install 3.12 --default
+- uv python list --only-installed
+- python --version
+
 
 ## VS Code 다운로드
 - https://code.visualstudio.com/download 
